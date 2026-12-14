@@ -47,7 +47,7 @@ public class Reproductor extends Fragment implements Runnable {
         skBProgreso = (SeekBar) reproductor.findViewById(R.id.skBProgreso);
 
         Datos.setReproductor(this);
-        mostrarInfoCancion(getActivity());
+        //mostrarInfoCancion(getActivity());
 
         if (savedInstanceState == null) {
             hilo = new Thread(this);

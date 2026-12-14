@@ -66,7 +66,7 @@ public class Portada extends Fragment {
             }
         });
 
-        for (int i = 0; i < Datos.getMusicService().getCursor().getCount(); i++) {
+        for (int i = 0; i < 3; i++) {
             mPagerAdapter.addView(null);
         }
 

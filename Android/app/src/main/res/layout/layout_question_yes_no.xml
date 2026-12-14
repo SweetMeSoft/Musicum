@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal">
+
+    <RelativeLayout
+        android:id="@+id/layout_camera"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/camera"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:scaleType="fitCenter"
+            android:src="@mipmap/camera" />
+
+        <ImageView
+            android:id="@+id/erase"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentRight="true"
+            android:src="@mipmap/erase_photo" />
+    </RelativeLayout>
+
+    <EditText
+
+        android:id="@+id/one_edittext"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/border_edittext_gray"
+        android:gravity="left"
+        android:nestedScrollingEnabled="true"
+        android:paddingLeft="5dp"
+        android:singleLine="false"
+        android:text=""
+        android:textColor="@color/BlueDark" />
+
+    <RelativeLayout
+        android:id="@+id/layout_record"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/record"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/record"
+            android:text="logout" />
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/second"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/border_blue_questions"
+        android:gravity="center"
+        android:text="esto es una prueba2"
+        android:textColor="@color/BlueDark" />
+
+    <TextView
+        android:id="@+id/third"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/border_blue_questions"
+        android:gravity="center"
+        android:text="esto es una prueba3"
+        android:textAlignment="center"
+        android:textColor="@color/BlueDark" />
+
+    <RelativeLayout
+        android:id="@+id/layout_recycler"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/border_black_recyclerview"
+        android:orientation="horizontal">
+
+        <android.support.v7.widget.RecyclerView
+            android:id="@+id/list_todo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scrollbarFadeDuration="50"
+            android:scrollbarSize="3dp"
+            android:scrollbarStyle="outsideOverlay"
+            android:scrollbars="vertical" />
+    </RelativeLayout>
+
+    <Button
+        android:id="@+id/add"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_enable"
+        android:text="gg"
+        android:textColor="@color/White" />
+
+    <Button
+        android:id="@+id/update"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/button_update"
+        android:text="actualizar"
+        android:textColor="@color/White" />
+
+    <Button
+        android:id="@+id/cancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/button_cancel"
+        android:text="cancelar"
+        android:textColor="@color/White" />
+</RelativeLayout>
+

@@ -14,5 +14,14 @@
     <color name="mi_blanco">#FFFFFF</color>
     <color name="mi_negro">#000000</color>
     <color name="widget_background">#66222222</color>
+    <color name="red">#FF1616</color>
+    <color name="green">#1BA60C</color>
+    <color name="White">#ffffff</color>
+    <color name="Blue">#00BFF1</color>
+    <color name="Orange">#FF9800</color>
+    <color name="BlueDark">#083DC2</color>
+    <color name="GrayDark">#616161</color>
+    <color name="Gray">#BBBBBB</color>
+    <color name="Black">#000000</color>
 
 </resources>

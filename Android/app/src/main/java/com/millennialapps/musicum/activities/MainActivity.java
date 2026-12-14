@@ -68,7 +68,7 @@ public class MainActivity extends BaseActivity {
         @Override
         public void onServiceConnected(ComponentName name, IBinder service) {
             MusicService.MusicBinder binder = (MusicService.MusicBinder) service;
-            //Datos.setMusicService(binder.getService());
+            Datos.setMusicService(binder.getService());
             Datos.setMusicBound(true);
         }
 
